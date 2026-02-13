@@ -1,0 +1,242 @@
+{
+    // --- INTERFACE MINIMALISTA ---
+    "workbench.statusBar.visible": true,
+    "workbench.sideBar.location": "left",
+    "editor.minimap.enabled": false,
+    "editor.scrollbar.vertical": "hidden",
+    "editor.scrollbar.horizontal": "hidden",
+    "workbench.editor.showTabs": "single",
+    "explorer.compactFolders": true,
+    "window.menuBarVisibility": "toggle",
+    "editor.renderLineHighlight": "none",
+    "editor.selectionHighlight": false,
+    "editor.guides.indentation": false,
+    "editor.labels.enabled": false,
+    "workbench.tips.enabled": false,
+
+    // --- VIM ---
+    "vim.useSystemClipboard": true,
+    "vim.leader": "<space>",
+    "vim.useCtrlKeys": false,
+
+    "vim.normalModeKeyBindingsNonRecursive": [
+        {
+            "before": ["<leader>", "t"],
+            "commands": ["workbench.action.terminal.toggleTerminal"]
+        },
+        {
+            "before": ["<leader>", "f"],
+            "commands": ["workbench.action.quickOpen"]
+        },
+        {
+            "before": ["<leader>", "w"],
+            "commands": ["workbench.action.files.save"]
+        },
+        {
+            "before": ["<leader>", "z"],
+            "commands": ["workbench.action.toggleZenMode"]
+        },
+        {
+            "before": ["<leader>", "l"],
+            "after": [":", "%", "s", "/", "\"", "/", "'", "/", "g", "c", "<CR>"]
+        }
+    ],
+
+    "vim.insertModeKeyBindings": [
+        {
+            "before": ["°", "°"],
+            "after": ["<Esc>"]
+        }
+    ],
+
+    // --- EDITOR ---
+    "editor.lineNumbers": "relative",
+    "editor.wordWrap": "on",
+    "editor.wordWrapColumn": 80,
+    "editor.wrappingIndent": "indent",
+    "editor.lightbulb.enabled": "off",
+    "editor.links": false,
+    "editor.occurrencesHighlight": "off",
+
+    // --- TERMINAL ---
+    "terminal.integrated.fontSize": 14,
+    "terminal.integrated.cursorBlinking": true,
+    "terminal.integrated.cursorStyle": "block",
+
+    "terminal.integrated.profiles.windows": {
+        "Git Bash": {
+            "path": "C:\\Program Files\\Git\\bin\\bash.exe",
+            "args": ["--login", "-i"]
+        }
+    },
+    "terminal.integrated.defaultProfile.windows": "Git Bash",
+
+    // --- PERFORMANCE ---
+    "workbench.startupEditor": "none",
+    "window.restoreWindows": "none",
+    "security.workspace.trust.untrustedFiles": "open",
+    "git.autofetch": true,
+    "typescript.updateImportsOnFileMove.enabled": "always",
+
+    // --- EXPLORER NESTING ---
+    "explorer.fileNesting.enabled": true,
+    "explorer.fileNesting.expand": false,
+    "explorer.fileNesting.patterns": {
+        "*.module.ts": "${capture}.controller.ts, ${capture}.service.ts, ${capture}.module.spec.ts, ${capture}.controller.spec.ts, ${capture}.service.spec.ts",
+        "*.controller.ts": "${capture}.controller.spec.ts, ${capture}.dto.ts, ${capture}.entity.ts",
+        "*.service.ts": "${capture}.service.spec.ts",
+        "*.ts": "${capture}.spec.ts, ${capture}.test.ts, ${capture}.config.ts, ${capture}.model.ts",
+        "*.js": "${capture}.test.js, ${capture}.spec.js, ${capture}.config.js",
+        "*.jsx": "${capture}.test.jsx, ${capture}.spec.jsx, ${capture}.config.jsx",
+        "*.tsx": "${capture}.test.tsx, ${capture}.spec.tsx, ${capture}.config.tsx",
+        "*.css": "${capture}.module.css, ${capture}.min.css",
+        "*.scss": "${capture}.module.scss, ${capture}.min.scss",
+        "package.json": "package-lock.json, nest-cli.json, tsconfig.json, tsconfig.build.json, eslint.config.mjs, .prettierrc"
+    },
+
+    // --- SEU TEMA (INTOCADO) ---
+    // ============================
+    // 🎨 WORKBENCH COLORS
+    // ============================
+    "workbench.colorCustomizations": {
+      "editor.background": "#0A0A0A",
+      "sideBar.background": "#0A0A0A",
+      "activityBar.background": "#0A0A0A",
+      "panel.background": "#0A0A0A",
+      "statusBar.background": "#0A0A0A",
+      "titleBar.activeBackground": "#0A0A0A",
+
+      "editor.lineHighlightBackground": "#151515",
+      "editor.selectionBackground": "#1F1F1F",
+
+      "editorCursor.foreground": "#FF4C4C",
+
+      "terminal.background": "#0A0A0A",
+      "terminal.foreground": "#E6EDF3",
+
+      "terminalCursor.foreground": "#FF4C4C",
+      "terminalCursor.background": "#FF4C4C",
+
+      "terminal.ansiBlack": "#1B1B1B",
+      "terminal.ansiRed": "#FF4C4C",
+      "terminal.ansiGreen": "#98C379",
+      "terminal.ansiYellow": "#E5C07B",
+      "terminal.ansiBlue": "#61AFEF",
+      "terminal.ansiMagenta": "#C678DD",
+      "terminal.ansiCyan": "#56B6C2",
+      "terminal.ansiWhite": "#E6EDF3",
+
+      "statusBar.debuggingBackground": "#E1060033",
+      "statusBar.debuggingForeground": "#FF4C4C",
+
+      "toolbar.activeBackground": "#E1060026",
+
+      "button.background": "#E10600",
+      "button.foreground": "#FFFFFF",
+      "button.hoverBackground": "#FF2A2A",
+
+      "activityBarBadge.background": "#E10600",
+      "activityBar.activeBorder": "#E10600"
+    },
+
+    // ============================
+    // 🧠 CODE COLORS
+    // ============================
+
+    "editor.tokenColorCustomizations": {
+      "textMateRules": [
+
+        {
+          "scope": ["comment", "punctuation.definition.comment"],
+          "settings": {
+            "foreground": "#5C6370",
+            "fontStyle": "italic"
+          }
+        },
+
+        {
+          "scope": [
+            "keyword",
+            "storage.type",
+            "keyword.control",
+            "keyword.operator"
+          ],
+          "settings": {
+            "foreground": "#FF4C4C"
+          }
+        },
+
+        {
+          "scope": ["entity.name.function"],
+          "settings": {
+            "foreground": "#FF6B6B"
+          }
+        },
+
+        {
+          "scope": [
+            "meta.method-call",
+            "support.function",
+            "entity.name.function.call"
+          ],
+          "settings": {
+            "foreground": "#FF8787"
+          }
+        },
+
+        {
+          "scope": ["string"],
+          "settings": {
+            "foreground": "#98C379"
+          }
+        },
+
+        {
+          "scope": ["constant.numeric"],
+          "settings": {
+            "foreground": "#E5C07B"
+          }
+        },
+
+        {
+          "scope": ["variable"],
+          "settings": {
+            "foreground": "#E6EDF3"
+          }
+        },
+
+        {
+          "scope": ["entity.name.type", "support.type"],
+          "settings": {
+            "foreground": "#61AFEF"
+          }
+        },
+
+        {
+          "scope": ["invalid"],
+          "settings": {
+            "foreground": "#FFFFFF",
+          }
+        }
+      ]
+    },
+    "workbench.iconTheme":"symbols",
+
+    // --- GITLENS ---
+    "gitlens.ai.model": "vscode",
+    "gitlens.ai.vscode.model": "copilot:gpt-4.1",
+
+    // --- ICONS NEST ---
+    "symbols.files.associations": {
+        "*.module.ts": "nest",
+        "*.controller.ts": "nest-controller",
+        "*.controller.spec.ts": "nest-controller",
+        "*.service.ts": "nest-service",
+        "*.service.spec.ts": "nest-service"
+    },
+
+    // --- OUTROS ---
+    "workbench.externalBrowser": "chrome",
+    "diffEditor.ignoreTrimWhitespace": false,
+    "php.validate.executablePath": ""
+}
