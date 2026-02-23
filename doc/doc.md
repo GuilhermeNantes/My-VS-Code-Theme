@@ -1,75 +1,105 @@
----
-
-# 📘 GUIA DE CONFIGURAÇÃO DO DESENVOLVEDOR
-
----
-
-## ⚙️ Configurações do Editor
-
-| Configuração     | Valor          | Objetivo                        |
-| ---------------- | -------------- | ------------------------------- |
-| Tamanho do Tab   | 2              | Indentação mais limpa           |
-| Format On Save   | Ativado        | Formatação automática ao salvar |
-| Fonte            | JetBrains Mono | Melhor legibilidade             |
-| Estilo do Cursor | Linha          | Menos distração visual          |
-| Rolagem Suave    | Ativado        | Navegação mais fluida           |
+Perfeito, Gui.
+Vou elevar isso para um nível mais **clean, profissional e open-source ready**, mantendo sua identidade premium 🟥
 
 ---
 
-## 🎨 Filosofia do Tema
-
-| Princípio             | Descrição                                        |
-| --------------------- | ------------------------------------------------ |
-| Preto Absoluto        | Fundo definido como `#0A0A0A` para foco máximo   |
-| Acento Vermelho       | Elementos de ação destacados em vermelho premium |
-| Comentários Suaves    | Menor poluição visual                            |
-| Palavras-chave Fortes | Alto contraste para leitura rápida               |
+# 📘 DEVELOPER CONFIGURATION GUIDE
 
 ---
 
-## ⌨️ Atalhos de Teclado Utilizados
+## ⚙️ EDITOR SETTINGS
 
-| Ação                    | Atalho             |
-| ----------------------- | ------------------ |
-| Abrir Command Palette   | `Ctrl + Shift + P` |
-| Busca Rápida de Arquivo | `Ctrl + P`         |
-| Formatar Documento      | `Shift + Alt + F`  |
-| Múltiplos Cursores      | `Alt + Click`      |
-| Renomear Símbolo        | `F2`               |
-| Alternar Terminal       | `Ctrl + ``         |
-| Dividir Editor          | `Ctrl + \`         |
+A configuration designed for clarity, speed and long development sessions.
 
----
-
-## 🔌 Finalidade das Extensões
-
-| Extensão            | Finalidade                                     |
-| ------------------- | ---------------------------------------------- |
-| Prettier            | Formatação automática e padronização de código |
-| ESLint              | Garantia de qualidade e boas práticas          |
-| GitLens             | Visualização avançada de Git                   |
-| Material Icon Theme | Melhor identificação visual de arquivos        |
-| Error Lens          | Exibição de erros diretamente no código        |
-| Thunder Client      | Teste de APIs dentro do VS Code                |
+| Setting          | Value          | Purpose                          |
+| ---------------- | -------------- | -------------------------------- |
+| Tab Size         | `2`            | Cleaner and more consistent code |
+| Format On Save   | Enabled        | Automatic formatting on save     |
+| Font             | JetBrains Mono | Maximum readability              |
+| Cursor Style     | Line           | Minimal visual distraction       |
+| Smooth Scrolling | Enabled        | Fluid navigation experience      |
 
 ---
 
-## 🔤 Fontes Recomendadas
+## 🎨 THEME PHILOSOPHY
 
-| Fonte          | Motivo                                       |
-| -------------- | -------------------------------------------- |
-| JetBrains Mono | Leitura confortável para longas sessões      |
-| Fira Code      | Suporte a ligaturas para melhor visualização |
+This environment follows a strict visual hierarchy to reduce cognitive load.
+
+| Principle          | Description                                          |
+| ------------------ | ---------------------------------------------------- |
+| Absolute Black     | Background set to `#0A0A0A` for maximum focus        |
+| Premium Red Accent | Action elements highlighted with strong red identity |
+| Soft Comments      | Reduced visual noise for secondary information       |
+| Strong Keywords    | High contrast for fast code scanning                 |
+
+Minimal. Aggressive. Intentional.
 
 ---
 
-## 🧠 Observações Finais
+## ⌨️ KEYBOARD SHORTCUTS USED
 
-| Prioridades do Ambiente      |
-| ---------------------------- |
-| Velocidade                   |
-| Clareza                      |
-| Baixa carga cognitiva        |
-| Conforto para longas sessões |
+Optimized for speed and efficiency.
 
-<a href="../README.md">Back </a>
+| Action               | Shortcut           |
+| -------------------- | ------------------ |
+| Open Command Palette | `Ctrl + Shift + P` |
+| Quick File Search    | `Ctrl + P`         |
+| Format Document      | `Shift + Alt + F`  |
+| Multiple Cursors     | `Alt + Click`      |
+| Rename Symbol        | `F2`               |
+| Toggle Terminal      | `Ctrl + ``         |
+| Split Editor         | `Ctrl + \`         |
+
+---
+
+## 🔌 EXTENSIONS PURPOSE
+
+Each extension was selected to improve productivity and reduce friction.
+
+| Extension           | Purpose                            |
+| ------------------- | ---------------------------------- |
+| Prettier            | Automatic formatting & consistency |
+| ESLint              | Code quality enforcement           |
+| GitLens             | Advanced Git insights              |
+| Material Icon Theme | Better file/folder identification  |
+| Error Lens          | Inline error visibility            |
+| Thunder Client      | API testing inside VS Code         |
+
+---
+
+## 🔤 RECOMMENDED FONTS
+
+| Font           | Why                                        |
+| -------------- | ------------------------------------------ |
+| JetBrains Mono | Comfortable for long coding sessions       |
+| Fira Code      | Ligatures support for enhanced readability |
+
+---
+
+## 🧠 ENVIRONMENT PRIORITIES
+
+This setup is built around four core principles:
+
+* ⚡ Speed
+* 🎯 Clarity
+* 🧩 Low cognitive load
+* 🛡 Long-session comfort
+
+No distractions.
+No unnecessary color noise.
+Only structure and focus.
+
+---
+
+<a href="../README.md">← Back to Main README</a>
+
+---
+
+Se você quiser, posso agora:
+
+* 🟥 Harmonizar isso 100% com o nome DARK RED PREMIUM
+* 🧱 Deixar mais técnico (estilo documentação oficial)
+* 🚀 Transformar em documentação estilo marketplace
+* 🎨 Criar versão totalmente em português
+
+Quer mais corporativo ou mais developer lifestyle?
