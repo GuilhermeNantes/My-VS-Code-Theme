@@ -27,11 +27,11 @@ Minimal. Aggressive. Professional.
 
 ### Editor
 
-<img src="./assets/Captura de tela 2026-02-13 094725.png" alt="Editor Preview">
+<img src="./assets/Captura de tela 2026-02-23 112949.png" alt="Editor Preview">
 
 ### Terminal
 
-<img src="./assets/Captura de tela 2026-02-13 095950.png" alt="Terminal Preview">
+<img src="./assets/Captura de tela 2026-02-23 113402.png" alt="Terminal Preview">
 
 ---
 
